@@ -1,0 +1,23 @@
+@Server_HostAddress = http://localhost:5456
+@BankAccountId = 9a23ab78-c6bf-43ac-9643-7479f7b91075
+
+GET {{Server_HostAddress}}/api/bankaccounts
+Accept: application/json
+
+###
+
+POST {{Server_HostAddress}}/api/bankaccounts
+Content-Type: application/json
+Accept: application/json
+
+{
+	"holderName": "George",
+	"balance": 1
+}
+
+###
+
+DELETE {{Server_HostAddress}}/api/bankaccounts/{{BankAccountId}}
+Accept: application/json
+
+###

@@ -1,0 +1,36 @@
+# Workspace-wide ignore rules for StudyAspire
+
+# Build artifacts (.NET)
+**/[Bb]in/
+**/[Oo]bj/
+
+# IDE and user-specific files
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Aspire generated output
+StudyAspire.AppHost/aspire-output/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs and local env
+**/logs/
+**/*.log
+.env
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
